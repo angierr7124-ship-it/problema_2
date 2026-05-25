@@ -55,6 +55,7 @@ for i, producto in enumerate(menu, start=1):
 
     print(f"| {i:<2} | {nombre:<20} | {categoria:9} | ${precio:>14.2f}  | ${precio_final:>15.2f}  |")
     print("+----+----------------------+-----------+------------------+-------------------+")
+    print (f"Se ha aplicado un 15% a los productos de la categoría: {categoria_promocion} con precio mayor a: {umbral_precio}   ")
     
 
 
